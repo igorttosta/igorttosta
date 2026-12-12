@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="236" viewBox="0 0 495 236" role="img" aria-label="Linguagens mais usadas">
+  <title>Linguagens mais usadas</title>
+  <rect x="0.5" y="0.5" width="494" height="235" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="25" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#4493f8">Linguagens mais usadas</text>
+  <clipPath id="bar"><rect x="25" y="60" width="445" height="8" rx="4"/></clipPath>
+  <rect x="25" y="60" width="445" height="8" rx="4" fill="#21262d"/>
+  <g clip-path="url(#bar)">
+    <rect x="25.00" y="60" width="348.13" height="8" fill="#3178c6"/>
+    <rect x="373.13" y="60" width="56.37" height="8" fill="#A97BFF"/>
+    <rect x="429.51" y="60" width="17.08" height="8" fill="#f1e05a"/>
+    <rect x="446.58" y="60" width="10.78" height="8" fill="#663399"/>
+    <rect x="457.36" y="60" width="5.18" height="8" fill="#e34c26"/>
+    <rect x="462.54" y="60" width="3.01" height="8" fill="#3572A5"/>
+  </g>
+  <circle cx="30" cy="102" r="5" fill="#3178c6"/>
+  <text x="41" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">TypeScript <tspan fill="#9198a1">78,2%</tspan></text>
+  <circle cx="265" cy="102" r="5" fill="#A97BFF"/>
+  <text x="276" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">Kotlin <tspan fill="#9198a1">12,7%</tspan></text>
+  <circle cx="30" cy="142" r="5" fill="#f1e05a"/>
+  <text x="41" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">JavaScript <tspan fill="#9198a1">3,8%</tspan></text>
+  <circle cx="265" cy="142" r="5" fill="#663399"/>
+  <text x="276" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">CSS <tspan fill="#9198a1">2,4%</tspan></text>
+  <circle cx="30" cy="182" r="5" fill="#e34c26"/>
+  <text x="41" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">HTML <tspan fill="#9198a1">1,2%</tspan></text>
+  <circle cx="265" cy="182" r="5" fill="#3572A5"/>
+  <text x="276" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3">Python <tspan fill="#9198a1">0,7%</tspan></text>
+</svg>
