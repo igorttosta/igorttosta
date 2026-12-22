@@ -7,8 +7,13 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 
-const QUERY = `
+const ID_QUERY = `
 query ($login: String!) {
+  user(login: $login) { id }
+}`;
+
+const QUERY = `
+query ($login: String!, $authorId: ID!, $since: GitTimestamp!) {
   user(login: $login) {
     pullRequests { totalCount }
     issues { totalCount }
@@ -16,13 +21,19 @@ query ($login: String!) {
       totalCount
       nodes {
         stargazerCount
+        defaultBranchRef {
+          target {
+            ... on Commit {
+              history(author: { id: $authorId }, since: $since) { totalCount }
+            }
+          }
+        }
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
           edges { size node { name color } }
         }
       }
     }
     contributionsCollection {
-      totalCommitContributions
       contributionCalendar {
         totalContributions
         weeks { contributionDays { date contributionCount } }
@@ -42,17 +53,24 @@ const TOP_LANGUAGES = 6;
 // Os dois cards ficam lado a lado no README, então usam a mesma altura.
 const HEIGHT = 236;
 
-async function fetchUser(login, token) {
+async function graphql(query, variables, token) {
   const res = await fetch("https://api.github.com/graphql", {
     method: "POST",
-    headers: { Authorization: `bearer ${token}`, "Content-Type": "application/json", "User-Agent": login },
-    body: JSON.stringify({ query: QUERY, variables: { login } }),
+    headers: { Authorization: `bearer ${token}`, "Content-Type": "application/json", "User-Agent": variables.login },
+    body: JSON.stringify({ query, variables }),
   });
   if (!res.ok) throw new Error(`GitHub API respondeu ${res.status}: ${await res.text()}`);
   const json = await res.json();
   if (json.errors?.length) throw new Error(`Erro na consulta GraphQL: ${JSON.stringify(json.errors)}`);
-  if (!json.data?.user) throw new Error(`Usuário "${login}" não encontrado`);
+  if (!json.data?.user) throw new Error(`Usuário "${variables.login}" não encontrado`);
   return json.data.user;
+}
+
+async function fetchUser(login, token) {
+  const { id } = await graphql(ID_QUERY, { login }, token);
+  const since = new Date();
+  since.setFullYear(since.getFullYear() - 1);
+  return graphql(QUERY, { login, authorId: id, since: since.toISOString() }, token);
 }
 
 function computeStreaks(days) {
@@ -94,7 +112,8 @@ export function summarize(user) {
 
   return {
     contributions: calendar.totalContributions,
-    commits: user.contributionsCollection.totalCommitContributions,
+    // Soma por repositório: o totalCommitContributions da API não detalha os commits privados.
+    commits: repos.reduce((sum, r) => sum + (r.defaultBranchRef?.target?.history?.totalCount ?? 0), 0),
     pullRequests: user.pullRequests.totalCount,
     issues: user.issues.totalCount,
     stars: repos.reduce((sum, r) => sum + r.stargazerCount, 0),

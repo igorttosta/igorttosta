@@ -28,11 +28,18 @@ Desenvolvedor Fullstack com cerca de 4 anos de experiência construindo APIs, mi
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
+**Mobile e desktop**
+
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
+
 **Bancos de dados**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
 **Infra e DevOps**
 
@@ -59,12 +66,13 @@ Desenvolvedor Fullstack com cerca de 4 anos de experiência construindo APIs, mi
 
 | Projeto | Descrição | Stack |
 |---|---|---|
+| **Mini-mall** · código privado | Caixa (PDV), estoque, fiado, entregas e relatórios para pequenos comércios. Vende sem internet, roda em um instalador Windows que se atualiza sozinho e tem licença assinada, renovada por um app Android próprio | NestJS, Next.js, PostgreSQL, Prisma, Electron, React Native |
 | [**Clínica Vet**](https://github.com/igorttosta/clinica-vet) | Plataforma de gestão para clínicas veterinárias: tutores, pets, agenda, prontuário e painel admin com permissões por perfil. Em desenvolvimento | Next.js, NestJS, PostgreSQL, React Native, monorepo |
 | [**Social Network**](https://github.com/igorttosta/Social-Network) | Rede social fullstack com notificações em tempo real: a API publica eventos no RabbitMQ e os entrega via Socket.IO | Node.js, Express, MongoDB, RabbitMQ, Socket.IO, React |
 | [**Kafka Connect**](https://github.com/igorttosta/Kafka-Connect) | Sincronização bidirecional entre dois PostgreSQL com modelos diferentes, via CDC | Kafka Connect, Debezium, ksqlDB, PostgreSQL |
-| [**Nosso Álbum**](https://github.com/igorttosta/Site-Presente) · [demo](https://site-presente-rust.vercel.app) | Álbum de fotos privado com trilha sonora do Spotify por álbum | Next.js 16, Prisma, PostgreSQL, OAuth |
+| **Nosso Álbum** · [demo](https://site-presente-rust.vercel.app) | Álbum de fotos privado com trilha sonora do Spotify por álbum | Next.js 16, Prisma, PostgreSQL, OAuth |
 | [**Point Control**](https://github.com/igorttosta/Point-Control) | API REST de controle de ponto com login via JWT e migrations versionadas | NestJS, TypeORM, PostgreSQL |
-| [**Portfólio**](https://github.com/igorttosta/portfolio) · [demo](https://itm-portfolio.vercel.app) | Meu portfólio pessoal com experiências e projetos | Next.js, TypeScript, Tailwind |
+| [**Central de Jogos**](https://github.com/igorttosta/central-de-jogos) · [baixar APK](https://github.com/igorttosta/central-de-jogos/releases/latest/download/central-de-jogos.apk) | Jogos de festa para jogar com um celular só. Funciona offline e se atualiza pelo próprio app | JavaScript, Capacitor, Android, GitHub Actions |
 
 > 🔑 Demo do **Nosso Álbum**: login `demo@nossoalbum.com` · senha `visitante2026` (acesso somente leitura, com álbuns de exemplo)
 
