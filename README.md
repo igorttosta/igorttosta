@@ -66,7 +66,7 @@ Desenvolvedor Fullstack com cerca de 4 anos de experiência construindo APIs, mi
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| **Mini-mall** · código privado | Caixa (PDV), estoque, fiado, entregas e relatórios para pequenos comércios. Vende sem internet, roda em um instalador Windows que se atualiza sozinho e tem licença assinada, renovada por um app Android próprio | NestJS, Next.js, PostgreSQL, Prisma, Electron, React Native |
+| [**Mini-mall**](https://github.com/igorttosta/mini-mall-app) · código privado | Caixa (PDV), estoque, fiado, entregas e relatórios para pequenos comércios. Vende sem internet, roda em um instalador Windows que se atualiza sozinho e tem licença assinada, renovada por um app Android próprio | NestJS, Next.js, PostgreSQL, Prisma, Electron, React Native |
 | [**Clínica Vet**](https://github.com/igorttosta/clinica-vet) | Plataforma de gestão para clínicas veterinárias: tutores, pets, agenda, prontuário e painel admin com permissões por perfil. Em desenvolvimento | Next.js, NestJS, PostgreSQL, React Native, monorepo |
 | [**Social Network**](https://github.com/igorttosta/Social-Network) | Rede social fullstack com notificações em tempo real: a API publica eventos no RabbitMQ e os entrega via Socket.IO | Node.js, Express, MongoDB, RabbitMQ, Socket.IO, React |
 | [**Kafka Connect**](https://github.com/igorttosta/Kafka-Connect) | Sincronização bidirecional entre dois PostgreSQL com modelos diferentes, via CDC | Kafka Connect, Debezium, ksqlDB, PostgreSQL |
